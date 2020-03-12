@@ -10,3 +10,6 @@ Install the packages in [packages.doc](../blob/master/packages.doc)
 
 cd picanbus_mon
 sudo apt-get install $(cat packages.doc)
+
+# Install cantools
+sudo pip3 install cantools
