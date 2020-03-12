@@ -1,5 +1,3 @@
-# Installation
-
 ## Hardware Used:
 * Raspberry Pi 3
 * iUniker Raspberry Pi 3 B+ Case
