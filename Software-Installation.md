@@ -10,6 +10,6 @@ Clone the repo to /home/pi:
 
 Install the packages in [packages.doc](../blob/master/packages.doc) and cantools from pypi
 
-`cd picanbus_mon`
-`sudo apt-get install $(cat packages.doc)`
-`sudo pip3 install cantools`
+`cd picanbus_mon`  
+`sudo apt-get install $(cat packages.doc)`  
+`sudo pip3 install cantools`  
