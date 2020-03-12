@@ -1,0 +1,1 @@
+To set up the pi in 1240x720 and have a custom splash screen do this
