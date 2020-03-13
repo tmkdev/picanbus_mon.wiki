@@ -12,3 +12,5 @@ Copy scripts/can0 -> /etc/network/interfaces./
 
 Reboot and both should be available. 
 
+Any other solution that can do 500kbps CAN should work. Like the CAN485 shield thing. Or any other MCP2515 based shield or board. ELM327 OBD interfaces WILL NOT EVER WORK. Don't ask. Google how to set up. 
+
