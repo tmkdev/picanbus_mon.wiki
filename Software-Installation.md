@@ -1,15 +1,8 @@
 On the Pi:
 
-Install git.
+Configure your Pi3 for SSH. Log in.. 
 
-`sudo apt-get install git`
+wget https://raw.githubusercontent.com/tmkdev/picanbus_mon/master/install.sh
+bash install.sh
 
-Clone the repo to /home/pi:
-
-`git clone https://github.com/tmkdev/picanbus_mon.git`
-
-Install the packages in [packages.doc](../blob/master/packages.doc) and cantools from pypi
-
-`cd picanbus_mon`  
-`sudo apt-get install $(cat packages.doc)`  
-`sudo pip3 install cantools`  
+It will reboot into the app. 
