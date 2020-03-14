@@ -1,7 +1,7 @@
 ## Hardware Used:
 * Raspberry Pi 3
 * iUniker Raspberry Pi 3 B+ Case
-* [Canable](https://canable.io/) running candlelight firmware
+* [Canable](https://canable.io/) running [Candlelight Firmware](https://github.com/candle-usb/candleLight_fw)
 * DS3231 RTC (Totally Optional)
 * Various HDMI and USB cables
 * USB Car Charger capable of 2.4A 
