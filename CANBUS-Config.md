@@ -1,4 +1,4 @@
-Couple of things..
+Install script does this for you. 
 
 Set up a virtual vcan interface if you want to test things. You can replay raw canbus logs into vcan0 and set hs_disp.py to read from it. 
 
