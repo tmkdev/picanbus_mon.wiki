@@ -8,12 +8,15 @@
 * Cadillac CTS Navtool for HDMI->OEM Screen integration and Android Auto
 
 ## Car Mods
-I ended up installing this thing in my center console. I bought a wrecked one from ebay so that I could cut up and hack on one without disassembling the car. For the Caddy CTS Gen2 you only need the cubby part. You just can't buy one anymore. I ended up installing a panel mount HDMI coupler and panel mount microusb coupler for Canable->CAN interface. I added a USB3 connector for Navtool to move my Android Auto connector from the front storage cubby to the center console. 
+I ended up installing this thing in my center console. I bought a wrecked one from ebay so that I could cut up and hack on one without disassembling the car. For the Caddy CTS Gen2 you only need the cubby part. You just can't buy one anymore. I ended up installing a panel mount HDMI coupler and panel mount microusb coupler for Canable->CAN interface. 
 
 I used the screw mounts on the back of pi case and a 2.5mm bolt on top to pin the case to the side of the center console cubbie. The bottom I used a screw as a stud. There was not enough clearance to use to heads to slot the pi in. It's still REALLY stable and solid. And I can easily remove the pi. Cable as needed - USB->Microusb->Canable. HDMI->HDMI->Navtool. USB->Navtool. USB Charger->USB switch->Pi. YOU MUST HAVE A SWITCH OR LIKE DEAD BATTERIES. Switched power in these cars is hard to find. Besides - I don't think I need this running all the time!?
 
-HDMI and USB3 were ran back to the navtool behind the radio. The canable sits just outside the cubbie at the end of the microusb panel mount. I cut up a OBD cable from a a cheap chinese OBD monitor I had and just connected CANH and CANL to the canable. Run it under the dash and up the console. 
+HDMI was run back to the navtool behind the radio. The canable sits just outside the cubbie at the end of the microusb panel mount. I cut up a OBD cable from a a cheap Chinese OBD monitor I had and just connected CANH and CANL to the canable. Run it under the dash and up the console. 
 
-![CutTemplate](../raw/master/screenshots/CutHole.jpg)
+![CutTemplate](../raw/master/screenshots/CutTemplate.jpg)
+![CutHole](../raw/master/screenshots/CutHole.jpg)
+![PanelConnectors](../raw/master/screenshots/PanelConnectors.jpg)
+![USBInside](../raw/master/screenshots/USBInside.jpg)
+![Installed](../raw/master/screenshots/PlugInTest_AllInstalled.jpg)
 
-https://github.com/tmkdev/picanbus_mon/raw/master/screenshots/CutHole.jpg
