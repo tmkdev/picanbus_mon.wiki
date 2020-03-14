@@ -13,3 +13,5 @@ I ended up installing this thing in my center console. I bought a wrecked one fr
 I used the screw mounts on the back of pi case and a 2.5mm bolt on top to pin the case to the side of the center console cubbie. The bottom I used a screw as a stud. There was not enough clearance to use to heads to slot the pi in. It's still REALLY stable and solid. And I can easily remove the pi. Cable as needed - USB->Microusb->Canable. HDMI->HDMI->Navtool. USB->Navtool. USB Charger->USB switch->Pi. YOU MUST HAVE A SWITCH OR LIKE DEAD BATTERIES. Switched power in these cars is hard to find. Besides - I don't think I need this running all the time!?
 
 HDMI and USB3 were ran back to the navtool behind the radio. The canable sits just outside the cubbie at the end of the microusb panel mount. I cut up a OBD cable from a a cheap chinese OBD monitor I had and just connected CANH and CANL to the canable. Run it under the dash and up the console. 
+
+![CutTemplate](../screenshots/CutTemplate.jpg)
