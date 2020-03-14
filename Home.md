@@ -1,3 +1,3 @@
 Welcome to the picanbus_mon wiki!
 
-![Screenshot](screenshots\screenshot_20200311004609.jpg)
+![Screenshot](../raw/master/screenshots/screenshot_20200311004609.jpg)
