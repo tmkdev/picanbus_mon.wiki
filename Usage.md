@@ -7,7 +7,7 @@ I have the following configured for inputs:
 * Gauges -> Perf screens (Meatball and 0-60) -> Graphs  
 +/- -> Scroll though the available screens in current mode  
 < - Take a screen shot.  
-> - Currently undefined.  
+\> - Currently undefined.  
 
 ## Configuring
 Everything is in config.py. You should be able to add a DBC for a different vehicle, and redefine everything in config.py to make it work. Probably. 
