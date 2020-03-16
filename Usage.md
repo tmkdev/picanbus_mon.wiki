@@ -5,6 +5,7 @@ Use the bluetooth media control. Sadly getting to the touch screen would be mega
 I have the following configured for inputs:  
 |> -> Mode Change. 
 * Gauges -> Perf screens (Meatball and 0-60) -> Graphs  
+
 +/- -> Scroll though the available screens in current mode  
 < - Take a screen shot.  
 \> - Currently undefined.  
