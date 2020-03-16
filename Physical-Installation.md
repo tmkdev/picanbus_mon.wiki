@@ -6,7 +6,7 @@
 * Various HDMI and USB cables
 * USB Car Charger capable of 2.4A 
 * Cadillac CTS Navtool for HDMI->OEM Screen integration and Android Auto
-* Bluetooth Media Control (Round $5 one from China) [Bi X7V7](https://www.ebay.com/itm/Bluetooth-Media-Audio-Music-Remote-Control-Button-Car-Steering-Wheel-New-Bi-X7V7)
+* Bluetooth Media Control (Round $5 one from China) [Bi X7V7](https://www.ebay.com/itm/Bluetooth-Media-Audio-Music-Remote-Control-Button-Car-Steering-Wheel-New-Bi-X7V7/303477766346?hash=item46a8af38ca:m:mqu0NUNnU0rlMYXlvVdEbFg)
 
 ## Car Mods
 I ended up installing this thing in my center console. I bought a wrecked one from ebay so that I could cut up and hack on one without disassembling the car. For the Caddy CTS Gen2 you only need the cubby part. You just can't buy one anymore. I ended up installing a panel mount HDMI coupler and panel mount microusb coupler for Canable->CAN interface. 
