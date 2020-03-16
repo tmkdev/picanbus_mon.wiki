@@ -2,10 +2,10 @@
 
 Use the bluetooth media control. Sadly getting to the touch screen would be mega hard. (I think you could split the 4 wire resistive membrane to a 4W resistive touch->USB. But you'd need to take a LOT of stuff apart.)
 
-I have the following configured for inputs:
-|> -> Mode Change. Gauges -> Perf screens (Meatball and 0-60) -> Graphs
-+/- -> Scroll though the available screens in current mode
-< - Take a screen shot.
+I have the following configured for inputs:  
+|> -> Mode Change. Gauges -> Perf screens (Meatball and 0-60) -> Graphs  
++/- -> Scroll though the available screens in current mode  
+< - Take a screen shot.  
 
 ## Configuring
 Everything is in config.py. You should be able to add a DBC for a different vehicle, and redefine everything in config.py to make it work. Probably. 
