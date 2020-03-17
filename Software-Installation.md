@@ -1,4 +1,6 @@
-Configure your Pi3 for SSH. Set up locale and timezones via raspi-config. Set up networking as you need to. Change your password from the default.
+[Set up your Pi. ](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
+
+Configure your Raspberry Pi for SSH. Set up locale and timezones via raspi-config. Set up networking as you need to. Change your password from the default.
 
 Log in.
 
