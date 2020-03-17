@@ -1,5 +1,5 @@
 ## Hardware Used:
-* Raspberry Pi 3
+* Raspberry Pi 3 (I have tested the install script on a Pi Zero too. Seems to be OK. Pi 4 would be better!) 
 * SD card. Probably 8GB or more. 
 * iUniker Raspberry Pi 3 B+ Case
 * [Canable](https://canable.io/) running [Candlelight Firmware](https://github.com/candle-usb/candleLight_fw)
