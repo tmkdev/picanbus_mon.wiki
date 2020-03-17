@@ -4,6 +4,6 @@ Log in.
 
 ```
 wget https://raw.githubusercontent.com/tmkdev/picanbus_mon/master/install.sh
-bash install.sh
+bash install.sh 2>&1 | tee install.log
 ```
 It will reboot into the app. 
