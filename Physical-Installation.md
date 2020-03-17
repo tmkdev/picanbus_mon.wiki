@@ -1,5 +1,6 @@
 ## Hardware Used:
 * Raspberry Pi 3
+* SD card. Probably 8GB or more. 
 * iUniker Raspberry Pi 3 B+ Case
 * [Canable](https://canable.io/) running [Candlelight Firmware](https://github.com/candle-usb/candleLight_fw)
 * DS3231 RTC (Totally Optional)
