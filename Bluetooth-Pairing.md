@@ -1,3 +1,5 @@
+I had to unpair and re-pair the BT003 like twice before it worked right.. 
+
 sudo bluetoothctl
 
 use "help" if you want more details about the available commands. The first time, you'll have to run the following:
